@@ -30,7 +30,7 @@ jobs:
         ./gradlew check
 
     - name: Projektor report URL
-      uses: craigatk/projektor-action@v14
+      uses: craigatk/projektor-action@v16.0.1
       if: failure() || success()
       with:
         print-link: true
